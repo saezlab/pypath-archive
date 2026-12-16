@@ -1,3 +1,17 @@
+.. warning::
+
+   **This repository is an archive. It is read-only and no longer
+   maintained.**
+
+   pypath is now ``omnipath-resources``, a package of the OmniPath monorepo
+   at https://github.com/saezlab/omnipath (``packages/resources``).
+   Install it with ``pip install omnipath-resources``. Its documentation is
+   at https://docs.omnipathdb.org/resources/.
+
+   This archive keeps pypath as it was on its ``master`` branch, with all
+   its old branches, tags and releases. The ``pypath-omnipath`` releases on
+   PyPI stay available.
+
 ============================================================================
 *pypath:* A Python module for molecular signaling prior knowledge processing
 ============================================================================
